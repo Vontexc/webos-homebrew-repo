@@ -1,0 +1,39 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1,
+    "prevUrl": null,
+    "nextUrl": null
+  },
+  "packages": [
+    {
+      "id": "com.lust.webos",
+      "title": "Lust",
+      "iconUri": "https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/icons/com.lust.webos.png",
+      "manifestUrl": "https://github.com/Vontexc/webos-homebrew-repo/releases/download/lust-0.3.4/manifest.json",
+      "manifest": {
+        "id": "com.lust.webos",
+        "version": "0.3.4",
+        "type": "web",
+        "title": "Lust",
+        "appDescription": "Videos von XVideos, Pornhub, xHamster, Eporner, YouPorn, Tube8 und YouJizz auf dem Fernseher: Suche, Kategorien, Favoriten, Bildqualitaet bis 4K. Nur fuer Erwachsene (18+).",
+        "iconUri": "https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/icons/com.lust.webos.png",
+        "sourceUrl": "https://github.com/Vontexc/webos-homebrew-repo",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/Vontexc/webos-homebrew-repo/releases/download/lust-0.3.4/com.lust.webos_0.3.4_all.ipk",
+        "ipkHash": {
+          "sha256": "e27cec84dacfac91fb972ef8a61131834464b21711bd9957ef519fcf75e248c1"
+        },
+        "ipkSize": 242472
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=4.0"
+      },
+      "shortDescription": "Video-Browser fuer Erwachsene (18+): 7 Seiten, Suche, Kategorien, bis 4K"
+    }
+  ]
+}
