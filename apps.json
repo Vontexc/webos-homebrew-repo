@@ -18,7 +18,7 @@
         "version": "0.3.4",
         "type": "web",
         "title": "Lust",
-        "appDescription": "Videos von XVideos, Pornhub, xHamster, Eporner, YouPorn, Tube8 und YouJizz auf dem Fernseher: Suche, Kategorien, Favoriten, Bildqualitaet bis 4K. Nur fuer Erwachsene (18+).",
+        "appDescription": "Adults only (18+). Browse and play videos from XVideos, Pornhub, xHamster, Eporner, YouPorn, Tube8 and YouJizz on your TV: search, categories, favourites, resume, quality up to 4K.",
         "iconUri": "https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/icons/com.lust.webos.png",
         "sourceUrl": "https://github.com/Vontexc/webos-homebrew-repo",
         "rootRequired": false,
@@ -33,7 +33,8 @@
       "requirements": {
         "webosRelease": ">=4.0"
       },
-      "shortDescription": "Video-Browser fuer Erwachsene (18+): 7 Seiten, Suche, Kategorien, bis 4K"
+      "shortDescription": "Adult video browser (18+) for 7 tube sites: search, categories, favourites, up to 4K",
+      "fullDescriptionUrl": "apps/com.lust.webos/full_description.html"
     }
   ]
 }
