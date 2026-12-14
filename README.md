@@ -1,31 +1,25 @@
-# Homebrew-Repository von Vontexc
+# Vontexc's Homebrew repository
 
-**English:** A personal repository for the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) on LG TVs. In the Homebrew Channel open **Settings → Add repository** and enter `https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/apps.json`.
+A personal repository for the [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) on LG TVs.
 
-**Lust** (`com.lust.webos`) is an **adults-only (18+)** video browser made for the TV remote. It shows what XVideos, Pornhub, xHamster, Eporner, YouPorn, Tube8 and YouJizz offer in one place and plays the videos in its own player. It includes a start page (continue watching, "for you", best of the week, newest), search across all sites, 41 categories, favourites, resume and picture quality up to 4K. It does not host or store any videos. It is a GPL-3.0 webOS port of the Android TV app "Lust" by ProfoundBandit86.
+## Add it to the Homebrew Channel
 
----
-
-Eigene Quelle für den [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) auf LG-Fernsehern.
-
-## Einbinden
-
-Im Homebrew Channel: **Einstellungen → Add repository** und diese Adresse eintragen:
+In the Homebrew Channel open **Settings → Add repository** and enter:
 
 ```
 https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/apps.json
 ```
 
-Danach erscheinen die Apps unten in der Liste des Homebrew Channels und lassen sich dort installieren und aktualisieren.
+The apps then show up at the bottom of the Homebrew Channel's app list, where you can install and update them.
 
 ## Apps
 
-| App | Beschreibung |
+| App | Description |
 |---|---|
-| **Lust** (`com.lust.webos`) | Video-Browser für Erwachsene (**18+**): XVideos, Pornhub, xHamster, Eporner, YouPorn, Tube8 und YouJizz mit Suche, Kategorien, Favoriten und Bildqualität bis 4K. Die App zeigt nur, was diese Seiten selbst anbieten, und speichert keine Inhalte. |
+| **Lust** (`com.lust.webos`) | **Adults only (18+).** A video browser made for the TV remote. It shows what 19 tube sites offer in one place and plays the videos in its own player: XVideos, XNXX, Pornhub, xHamster, Eporner, YouPorn, Tube8, RedTube, YouJizz, TNAFlix, EMPFlix, PornTrex, ZBPorn, 3Movs, AnySex, AlphaPorno, TXXX, HotMovs and UPornia. Start page with "For you" rows, best of the week, newest videos and favourites; search across all sites; 41 categories; picture quality up to 4K. No watch or search history is kept. It does not host or store any videos. |
 
-Die App-Dateien liegen unter [Releases](https://github.com/Vontexc/webos-homebrew-repo/releases).
+The app files are in the [releases](https://github.com/Vontexc/webos-homebrew-repo/releases).
 
-## Lizenz und Quellcode
+## License and source code
 
-Lust ist eine webOS-Fassung der Android-TV-App [„Lust“](https://gitlab.com/ProfoundBandit86/lust) von ProfoundBandit86 und steht wie das Original unter der GPL-3.0 (siehe `LICENSE`). Die IPK-Datei enthält den vollständigen, lesbaren Quellcode der App (HTML, CSS, JavaScript, nicht verkleinert).
+Lust is licensed under GPL-3.0 (see `LICENSE`). The IPK contains the app's full, readable source code (HTML, CSS and JavaScript, not minified). Originally based on [Lust](https://gitlab.com/ProfoundBandit86/lust) by ProfoundBandit86.
