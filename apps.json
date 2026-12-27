@@ -12,21 +12,21 @@
       "id": "com.lust.webos",
       "title": "Lust",
       "iconUri": "https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/icons/com.lust.webos.png",
-      "manifestUrl": "https://github.com/Vontexc/webos-homebrew-repo/releases/download/lust-0.4.1/manifest.json",
+      "manifestUrl": "https://github.com/Vontexc/webos-homebrew-repo/releases/download/lust-0.5.0/manifest.json",
       "manifest": {
         "id": "com.lust.webos",
-        "version": "0.4.1",
+        "version": "0.5.0",
         "type": "web",
         "title": "Lust",
         "appDescription": "Adults only (18+). Browse and play videos from 19 adult tube sites on your TV: search, categories, favourites, quality up to 4K.",
         "iconUri": "https://raw.githubusercontent.com/Vontexc/webos-homebrew-repo/main/icons/com.lust.webos.png",
         "sourceUrl": "https://github.com/Vontexc/webos-homebrew-repo",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/Vontexc/webos-homebrew-repo/releases/download/lust-0.4.1/com.lust.webos_0.4.1_all.ipk",
+        "ipkUrl": "https://github.com/Vontexc/webos-homebrew-repo/releases/download/lust-0.5.0/com.lust.webos_0.5.0_all.ipk",
         "ipkHash": {
-          "sha256": "43665608f7b00a495bbb77df5e9b5869c00f48dfa1f61be03e5083a1d7c0915c"
+          "sha256": "5716ee3a3a485a4edd4898a19deb56c03fd9890b64d4d3e2064b995d9fda88e3"
         },
-        "ipkSize": 244254
+        "ipkSize": 246390
       },
       "pool": "main",
       "category": "multimedia",
